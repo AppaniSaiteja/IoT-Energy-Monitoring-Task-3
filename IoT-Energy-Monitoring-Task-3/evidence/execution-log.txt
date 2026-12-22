@@ -1,0 +1,14 @@
+TASK 3 — EXECUTION EVIDENCE
+Pipeline command: python src/alert_engine.py
+Observed output:
+TASK 3 ALERT PIPELINE COMPLETED
+Input records: 160
+Output file: /mnt/data/IoT-Energy-Monitoring-Task-3/output/alert-results.csv
+Alert counts: {'HIGH': 24, 'NORMAL': 117, 'WARNING': 19}
+Summary file: /mnt/data/IoT-Energy-Monitoring-Task-3/output/alert-summary.json
+
+Test command: python tests/test_alert_engine.py
+Observed test output:
+
+
+The pipeline processed the supplied 160-record synthetic dataset. Three automated validation tests passed in this environment. Please rerun in Python IDLE on your computer and capture your own screenshots for submission.

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Three sample readings (320, 360, 400 W) produce a 3-reading average of 360 W and HIGH.",Observed rolling_average_watts=360.0 and alert_level=HIGH in the normal-input test.,PASS,tests/test_alert_engine.py: test_normal_input_calculates_rolling_average_and_alert
+T02,Missing or empty input,Missing input file is reported clearly; processing stops.,Observed FileNotFoundError raised for a nonexistent CSV path.,PASS,tests/test_alert_engine.py: test_missing_input_file_is_reported
+T03,Constraint violation,A negative watts value is rejected with a ValueError.,Observed ValueError: Watts cannot be negative at CSV row 2.,PASS,tests/test_alert_engine.py: test_negative_watts_is_rejected

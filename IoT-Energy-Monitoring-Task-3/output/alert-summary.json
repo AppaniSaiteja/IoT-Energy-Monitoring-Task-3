@@ -1,0 +1,17 @@
+{
+  "project": "IoT Energy Monitoring - Task 3: Build Alerts",
+  "input_file": "data/practice-data.csv",
+  "input_records": 160,
+  "rolling_window_readings": 3,
+  "thresholds_watts": {
+    "warning": 300.0,
+    "high": 350.0
+  },
+  "alert_counts": {
+    "HIGH": 24,
+    "NORMAL": 117,
+    "WARNING": 19
+  },
+  "output_file": "output/alert-results.csv",
+  "note": "Thresholds are illustrative project assumptions for synthetic practice data."
+}

@@ -1,0 +1,13 @@
+TASK 3 — START HERE
+
+1. Extract this ZIP file.
+2. Open Python IDLE.
+3. In IDLE click File > Open.
+4. Open src/alert_engine.py inside the extracted project folder.
+5. Press F5 (or Run > Run Module).
+6. Open output/alert-results.csv to see the rolling averages and alerts.
+7. In IDLE, open tests/test_alert_engine.py and press F5 to run the three tests.
+8. Take screenshots of the IDLE Shell showing the successful run and the three passing tests. Save them in evidence/.
+9. Upload the complete IoT-Energy-Monitoring-Task-3 folder to your GitHub Task 3 repository.
+
+Important: Keep data/practice-data.csv unchanged. The thresholds are documented practice assumptions, not real-world safety limits.
